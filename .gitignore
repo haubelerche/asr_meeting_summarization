@@ -19,7 +19,7 @@ env/
 *.swo
 
 # Output (regeneratable)
-output/
+# output/
 
 # Audio files (large)
 audio_records/
