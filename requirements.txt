@@ -1,0 +1,21 @@
+# === Core Pipeline Dependencies ===
+# Audio processing
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# ASR - Faster Whisper (CTranslate2 backend)
+faster-whisper>=1.0.0
+
+# Speaker Diarization
+pyannote.audio>=3.1.0
+
+# VAD
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# LLM Summarization
+google-generativeai>=0.8.0
+
+# Utilities
+python-dotenv>=1.0.0
+numpy>=1.24.0
