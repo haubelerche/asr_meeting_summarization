@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment
+.env
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output (regeneratable)
+output/
+
+# Audio files (large)
+audio_records/
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.ogg
+*.wma
+*.webm
+*.opus
+
+# Models (downloaded at runtime)
+models/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
